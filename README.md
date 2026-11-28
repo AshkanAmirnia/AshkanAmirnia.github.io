@@ -294,6 +294,31 @@ p {
     .tab-content.active {
       display: block; /* فقط بخش فعال نمایش داده می‌شود */
     }
+
+  /* Contemporary History Book Club */
+
+.bookclub-box {
+  background-color: rgba(16, 42, 67, 0.85);
+  border: 1px solid rgba(212, 175, 112, 0.65);
+  border-left: 4px solid #d4af70;
+  border-radius: 12px;
+  padding: 25px;
+  margin-top: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);}
+.bookclub-box h3 {color: #d4af70; font-size: 22px; margin-top: 0; margin-bottom: 15px;}
+.bookclub-box h3 i {margin-right: 10px;}
+.bookclub-box p {color: #e8e8e8; font-size: 16px; line-height: 1.8;}
+.bookclub-button {
+  display: inline-block;
+  color: #d4af70;
+  border: 1px solid #d4af70;
+  border-radius: 6px;
+  padding: 8px 18px;
+  margin-top: 15px;
+  text-decoration: none;
+  transition: 0.3s;}
+.bookclub-button:hover {background-color: #d4af70; color: #091d33;} 
+   
   </style>
 </head>
 <body>
@@ -405,19 +430,43 @@ p {
 
 
     <!-- محتوای تب چهارم: Hobbies -->
-    <div id="hobbies" class="tab-content">
-      <div class="left-align">
+    <!-- Hobbies -->
+<div id="hobbies" class="tab-content">
+  <div class="left-align">
 
-        <h3>Hobbies</h3>
-        <ul>
-          <li>Painting and drawing</li>
-          <li>Taking long walks in nature</li>
-          <li>Reading Novels and persian poem books</li>
-          <li>Watching movies, listening to music</li>
-   
-        </ul>
-      </div>
+    <h3>Hobbies</h3>
+
+    <ul>
+      <li>Painting and drawing</li>
+      <li>Taking long walks in nature</li>
+      <li>Reading novels and Persian poetry</li>
+      <li>Watching movies and listening to music</li>
+    </ul>
+
+    <!-- Contemporary History Book Club -->
+    <div class="bookclub-box">
+      <h3>
+        <i class="fa-solid fa-book-open"></i>
+        Contemporary History Book Club
+      </h3>
+      <p>
+        I currently facilitate an online book club 
+        dedicated to contemporary history, where we 
+        explore historical events, exchange perspectives, 
+        and engage in meaningful discussions.
+      </p>
+      <p>
+        If you share an interest in history and would 
+        like to join us, feel free to get in touch!
+      </p>
+      <a href="mailto:ashkan.amirnia@polymtl.ca?subject=History%20Book%20Club"
+         class="bookclub-button">
+        <i class="fa-solid fa-envelope"></i>
+        Contact Me to Join
+      </a>
     </div>
+  </div>
+</div>
 
 
 
