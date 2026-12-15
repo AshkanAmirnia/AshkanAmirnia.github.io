@@ -539,7 +539,7 @@ p {
 <div id="notes" class="tab-content">
   <h2 class="books-heading">
     <i class="fa-solid fa-book-open"></i>
-    Books &amp; Reflections
+    اشکان در جستوجوی معنا
   </h2>
 
   <p class="books-intro">
