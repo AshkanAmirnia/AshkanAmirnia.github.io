@@ -318,6 +318,65 @@ p {
   text-decoration: none;
   transition: 0.3s;}
 .bookclub-button:hover {background-color: #d4af70; color: #091d33;} 
+
+
+  /* ============================== */
+/* Books & Reflections            */
+/* ============================== */
+
+.books-heading {
+  text-align: center;
+  color: #d4af70;
+  font-family: Georgia, serif;
+  font-size: 30px;
+  margin-bottom: 15px;}
+
+.books-intro {text-align: center;
+  color: #e0e0e0;
+  max-width: 850px;
+  margin: 0 auto 35px;
+  line-height: 1.8;}
+
+.book-card {display: flex;
+  align-items: flex-start;
+  gap: 25px;
+  background-color: rgba(16, 42, 67, 0.85);
+  border: 1px solid rgba(212, 175, 112, 0.4);
+  border-left: 4px solid #d4af70;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 25px 0;
+  text-align: left;}
+
+.book-cover {width: 150px;
+  height: auto;
+  border-radius: 6px;
+  object-fit: contain;
+  flex-shrink: 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);}
+
+.book-info {flex: 1;
+  min-width: 0;}
+
+.book-title { color: #d4af70; font-family: Georgia, serif; font-size: 24px; margin: 0 0 10px;}
+.book-author {color: #e0e0e0; font-style: italic;}
+.book-category {color: #d4af70; font-size: 14px; margin-bottom: 15px;}
+.book-review summary {display: inline-block;cursor: pointer;color: #d4af70;border: 1px solid #d4af70;
+  padding: 8px 18px;border-radius: 6px;
+  margin-top: 15px;transition: 0.3s;}
+.book-review summary:hover {background-color: #d4af70; color: #091d33;}
+.review-content {margin-top: 25px; padding-top: 20px; border-top: 1px solid rgba(212, 175, 112, 0.4);
+  line-height: 2;overflow-wrap: break-word;}
+.review-content h4 {color: #d4af70; font-size: 20px;}
+.persian-text {direction: rtl;text-align: right;font-family: Tahoma, Arial, sans-serif;line-height: 2.2;}
+
+/* Mobile version */
+@media (max-width: 768px) {
+  .book-card {flex-direction: column;align-items: center;padding: 20px;}
+  .book-cover {width: 130px;}
+  .book-info {width: 100%;}
+  .book-title {font-size: 21px;}}
+
    
   </style>
 </head>
@@ -475,16 +534,99 @@ p {
 
 
     <!-- محتوای تب دوم: Notes -->
-    <div id="notes" class="tab-content">
-      <div class="left-align">
-       
-        <ul>
-         مقصد من رفتن است، با نرسیدن خوشم هر که به مقصد خوش است، مانده ی بن بست هاست
+    <!-- Books & Reflections -->
 
-        </ul>
-        
-      </div>
+<div id="notes" class="tab-content">
+  <h2 class="books-heading">
+    <i class="fa-solid fa-book-open"></i>
+    Books &amp; Reflections
+  </h2>
+
+  <p class="books-intro">
+    Beyond my academic and professional activities,
+    I enjoy exploring literature, history, and different
+    perspectives on human life and society.
+    This section is dedicated to my personal reflections,
+    reading notes, and reviews of books I have read.
+  </p>
+
+  <!-- Book 1 -->
+
+  <article class="book-card">
+
+    <img src="books/one-hundred-years.jpg"
+         alt="One Hundred Years of Solitude"
+         class="book-cover"
+         loading="lazy">
+
+    <div class="book-info">
+
+      <h3 class="book-title">
+        One Hundred Years of Solitude
+      </h3>
+
+      <h3 lang="fa" dir="rtl">
+        صد سال تنهایی
+      </h3>
+
+      <p class="book-author">
+        Gabriel García Márquez
+      </p>
+
+      <p class="book-category">
+        Literature | Magical Realism
+      </p>
+
+      <p>
+        Personal reflections on the novel.
+      </p>
+
+      <details class="book-review">
+
+        <summary>
+          <i class="fa-solid fa-book-open"></i>
+          Read My Reflections
+        </summary>
+
+        <div class="review-content persian-text"
+             lang="fa" dir="rtl">
+
+          <h4>معرفی کتاب</h4>
+
+          <p>
+            متن معرفی کتاب در این قسمت قرار می‌گیرد.
+          </p>
+
+          <h4>تأملات و دیدگاه‌های شخصی</h4>
+
+          <p>
+            متن تحلیل و نظرات شخصی من درباره کتاب
+            در این قسمت قرار می‌گیرد.
+          </p>
+
+          <h4>جمع‌بندی</h4>
+
+          <p>
+            متن جمع‌بندی در این قسمت قرار می‌گیرد.
+          </p>
+
+        </div>
+
+      </details>
+
     </div>
+
+  </article>
+
+  <!-- Add more books here -->
+
+  <p style="font-size: 13px; color: #bcbcbc;
+            text-align: center; margin-top: 40px;">
+
+    All reviews and interpretations presented here
+    reflect my personal views.
+  </p>
+</div>
 
 
 
