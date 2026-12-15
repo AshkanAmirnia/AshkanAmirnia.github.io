@@ -554,7 +554,7 @@ p {
 
   <article class="book-card">
 
-    <img src="books/one-hundred-years.jpg"
+    <img src="one-hundred-years.jpg"
          alt="One Hundred Years of Solitude"
          class="book-cover"
          loading="lazy">
