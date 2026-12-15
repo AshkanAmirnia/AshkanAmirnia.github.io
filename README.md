@@ -574,7 +574,7 @@ p {
       </p>
 
       <p class="book-category">
-        Literature | Magical Realism
+        Literature
       </p>
 
       <p>
