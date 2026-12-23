@@ -558,6 +558,50 @@ p {
          alt="One Hundred Years of Solitude"
          class="book-cover"
          loading="lazy">
+    <div class="book-info">
+      <h3 class="book-title">
+        One Hundred Years of Solitude
+      </h3>
+      <h3 lang="fa" dir="rtl">
+        صد سال تنهایی
+      </h3>
+      <p class="book-author">
+        Gabriel García Márquez
+      </p>
+      <p class="book-category">
+        Literature
+      </p>
+      <p>
+        Personal reflections on the novel.
+      </p>
+      <details class="book-review">
+        <summary>
+          <i class="fa-solid fa-book-open"></i>
+          Read My Reflections
+        </summary>
+
+        <div class="review-content persian-text"
+             lang="fa" dir="rtl">
+
+          <h4>معرفی کتاب</h4>
+
+          <p>
+            - بدون شک یکی از شاهکارهای ادبیات جهان. روی جلد نسخه ی ترجمه شده ی این کتاب با ترجمه ی بهمن فرزانه یک جمله نوشته شده راجع به این کتاب از ناتالیا گینزبورگ نویسنده ی ایتالیایی. ((اگر حقیقت داشته باشد که می گویند رمان مرده است یا در احتضار است، پس همگی از جای برخیزیم و به این آخرین رمان سلام بگوییم.)) بنظرم خیلی جمله ی درستیه در توصیف این رمان. 
+ </p>       
+        </div>
+      </details>
+    </div>
+  </article>
+
+
+ <!-- Book 1 -->
+
+  <article class="book-card">
+
+    <img src="one-hundred-years.jpg"
+         alt="One Hundred Years of Solitude"
+         class="book-cover"
+         loading="lazy">
 
     <div class="book-info">
 
@@ -616,6 +660,9 @@ p {
     </div>
 
   </article>
+
+
+
 
   <!-- Add more books here -->
 
