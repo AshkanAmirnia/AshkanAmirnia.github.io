@@ -603,22 +603,21 @@ p {
   </article>
 
 
- <!-- Book 1 -->
-
+ <!-- Book 2 -->
   <article class="book-card">
-    <img src="one-hundred-years.jpg"
-         alt="One Hundred Years of Solitude"
+    <img src="ShiningSun.jpg"
+         alt="A Thousand Splendid Suns"
          class="book-cover"
          loading="lazy">
     <div class="book-info">
       <h3 class="book-title">
-        One Hundred Years of Solitude
+        A Thousand Splendid Suns
       </h3>
       <h3 lang="fa" dir="rtl">
-        صد سال تنهایی
+        هزار خورشید تابان
       </h3>
       <p class="book-author">
-        Gabriel García Márquez
+        Khaled Hosseini
       </p>
       <p class="book-category">
         Literature
@@ -635,7 +634,7 @@ p {
              lang="fa" dir="rtl">
           <h4>معرفی کتاب</h4>
           <p>
-            -. 
+            - 
  </p>
         
         </div>
