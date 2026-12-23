@@ -645,6 +645,48 @@ p {
 
 
 
+ <!-- Book 2 -->
+  <article class="book-card">
+    <img src="Loveintimes.jpg"
+         alt="Love in the Time of Cholera"
+         class="book-cover"
+         loading="lazy">
+    <div class="book-info">
+      <h3 class="book-title">
+        Love in the Time of Cholera
+      </h3>
+      <h3 lang="fa" dir="rtl">
+        عشق در سال های وبا
+      </h3>
+      <p class="book-author">
+        Gabriel García Márquez
+      </p>
+      <p class="book-category">
+        Literature
+      </p>
+      <p>
+        Personal reflections on the novel.
+      </p>
+      <details class="book-review">
+        <summary>
+          <i class="fa-solid fa-book-open"></i>
+          Read My Reflections
+        </summary>
+        <div class="review-content persian-text"
+             lang="fa" dir="rtl">
+          <h4>معرفی کتاب</h4>
+          <p>
+            - 
+ </p>
+        </div>
+      </details>
+    </div>
+  </article>
+
+
+
+
+
   <!-- Add more books here -->
 
   <p style="font-size: 13px; color: #bcbcbc;
