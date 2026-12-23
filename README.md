@@ -634,7 +634,7 @@ p {
              lang="fa" dir="rtl">
           <h4>معرفی کتاب</h4>
           <p>
-            - 
+            - Coming soon :)
  </p>
         
         </div>
@@ -676,7 +676,7 @@ p {
              lang="fa" dir="rtl">
           <h4>معرفی کتاب</h4>
           <p>
-            - 
+            - Coming soon :)
  </p>
         </div>
       </details>
